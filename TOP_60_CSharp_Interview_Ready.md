@@ -1,8 +1,5 @@
 # C# Interview Preparation Notes
 
-> Reformatted from the original notes. Technical explanations and code examples are preserved as written; some examples may require corrections to compile.
-
-
 ## What is a Class?
 
 A class is a user-defined type in C# that acts as a blue print for creating objects. It defines the properties and behaviour of an object.
