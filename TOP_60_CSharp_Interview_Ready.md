@@ -327,11 +327,13 @@ override → In the child class to provide a new implementation.
 
 ### What is the difference between Method Overriding and Method Hiding?
 
-- Method Overriding
+Method Overriding
+-----------------
 Method Overriding is having methods with the same method name and same signature but in different classes.
 
-- Method Hiding
-In Method hiding, you can hide the implementation of base class from the derived class using NEW keyword.
+Method Hiding
+-------------
+In Method hiding, you can hide the implementation of base class from the derived class using NEW keyword and write its own implementation, it will not have any impact from the base class.
 
 ```csharp
 	public class BaseClass {
@@ -354,7 +356,7 @@ In Method hiding, you can hide the implementation of base class from the derived
 
 ### What are the adventages and limitations of OOPS?
 
-- - Adventages of OOPS
+Adventages of OOPS
 - Reuse of code through inheritance.
 - Flexibility through polymorphism.
 - Security of data through Data hiding/Encapsulation.
@@ -792,7 +794,7 @@ ref → The variable must be initialized before passing it to a method.
 out → The variable doesn't need to be initialized before passing it, but the method must assign it a value before returning normally.
 
 
-### What is the purpose of PRAMS keyword?
+### What is the purpose of PARAMS keyword?
 
 A PARAMS keyword allows us to pass a variable number of arguments to a method explictly creating an array.
 
@@ -1153,14 +1155,14 @@ DYNAMIC - The type of the variable is decided at the run time.
 ### What is the difference between "Readonly" and "Constant" variables?
 
 ReadOnly
-- -------
-Using readonly fields, we can assign values during DECLARATION as we as in constructor.
+---------
+Using readonly fields, we can assign values during DECLARATION as well as in constructor.
 The value of readonly field can be changed.
 Readonly fields can be created using readonly keyword
 Readonly is a runtime constant that means its can be assigned a value on the constructor initialization
 
-Constructor
-- ----------
+Constant
+--------
 Using const fields, we can assign values during DECLARATION not in later part.
 The value of const can not be changed.
 constant field can be created using const keyword.
@@ -1245,3 +1247,105 @@ Generation is a mechanism to collect the short-lived objects more frequently tha
 Dispose = Clean up NOW.
 
 Finalize = Cleanup fallback, timing unknown.
+
+### What Is Managed Code?
+
+Managed code is code whose execution is managed by CLR.
+
+```csharp
+public class Employee
+{
+    public string Name { get; set; }
+
+    public void Display()
+    {
+        Console.WriteLine(Name);
+    }
+}
+```
+This is ordinary managed C# code.
+
+### Why is it called managed?
+
+Because CLR provides services such as:
+
+Automatic memory management
+Garbage collection
+Type safety
+Exception handling
+
+### What Is Unmanaged Code?
+Unmanaged code executes outside CLR's managed execution environment.
+
+Examples include native C and C++ programs.
+
+Consider this C++ example:
+
+```cpp
+int* number = new int(100);
+
+delete number;
+```
+### C# Compilation Flow?
+
+### Step 1: Write C# Code
+
+### Step 2: C# Compiler Converts Code into IL
+
+The C# compiler, commonly called Roslyn, compiles the source code into Intermediate Language (IL).
+
+IL is not ordinary CPU machine code.
+
+It is an intermediate instruction format understood by the .NET runtime.
+
+The compiler also produces metadata describing types and members.
+
+### Step 3: Assembly Is Generated
+
+The compiler generates an assembly containing IL and metadata.
+
+Examples:
+
+MyApplication.dll
+MyLibrary.dll
+
+Assemblies contain information about the code, including type definitions and referenced members.
+
+### Step 4: CLR Loads the Assembly
+
+When the application executes, the .NET runtime loads the required assemblies and prepares the managed code for execution.
+
+### Step 5: JIT Converts IL into Machine Code
+
+JIT stands for Just-In-Time compiler.
+
+It translates IL into native machine instructions that the CPU can execute.
+
+For example:
+
+public static int Add(int a, int b)
+{
+    return a + b;
+}
+ 
+
+The method's IL can be JIT-compiled into machine code when needed.
+
+### Step 6: CPU Executes Machine Code
+
+Finally, the processor executes the native instructions.
+
+### Delegates, lambdas, reflection
+
+Delegate:
+
+A delegate is a type-safe reference to a method. It is commonly used for callbacks, event handling, and passing methods as parameters.
+
+Lambda:
+
+A lambda expression is a concise way to define an anonymous function. It is widely used with LINQ, delegates, and callbacks.
+
+Reflection:
+
+Reflection is a .NET feature that allows applications to inspect types, methods, properties, and metadata at runtime. It is useful for frameworks, dependency injection, serialization, and plugin systems.
+
