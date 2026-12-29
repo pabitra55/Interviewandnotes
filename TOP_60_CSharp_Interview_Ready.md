@@ -559,7 +559,7 @@ In C# the EXCEPTION can be handled using the following way.
 
 ### Explain Generics in C#? When and why to use them?
 
-Generics allow us to make classesd and methods type-independent or type safe.
+Generics allow us to make classes and methods type-independent or type safe.
 
 ```csharp
 	class Program {
@@ -901,7 +901,7 @@ class Program
 - Used in singleton class pattern.
 
 
-### What is extention methods in C# and when to use them?
+### What is extension methods in C# and when to use them?
 
 Extension metod allows you to add new methods in the existing class without modifying the source code of original class.
 
@@ -1348,4 +1348,27 @@ A lambda expression is a concise way to define an anonymous function. It is wide
 Reflection:
 
 Reflection is a .NET feature that allows applications to inspect types, methods, properties, and metadata at runtime. It is useful for frameworks, dependency injection, serialization, and plugin systems.
+
+### What is the difference between Static Class and Singleton?
+
+Static Class: You cannot create an object. You access its members directly using the class name.
+It is mainly used for utility functions.
+Static Class = No Object
+
+Singleton: You create one shared object and access functionality through that instance.
+Singleton = One Shared Object
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
